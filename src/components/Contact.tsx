@@ -25,8 +25,8 @@ const Contact = () => {
           {/* Map Embed */}
           <div className="rounded-2xl overflow-hidden shadow-card h-[400px] bg-muted">
             <iframe
-              title="Posizione ECFoP Velasca"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2794.5!2d9.3679!3d45.6167!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zVmltZXJjYXRl!5e0!3m2!1sit!2sit!4v1600000000000!5m2!1sit!2sit"
+              title="Posizione E.C.Fo.P. - Bakery Cafe"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1397.2!2d9.367!3d45.617!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4786b8e5e8d0f8f7%3A0x8e6f9a4c5b3d2a1e!2sE.C.Fo.P.%20-%20Bakery%20Cafe!5e0!3m2!1sit!2sit!4v1700000000000!5m2!1sit!2sit"
               width="100%"
               height="100%"
               style={{ border: 0 }}
