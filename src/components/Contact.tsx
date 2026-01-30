@@ -17,7 +17,7 @@ const Contact = () => {
             Dove Siamo
           </h2>
           <p className="font-body text-muted-foreground max-w-xl mx-auto">
-            Il nostro bar pasticceria si trova nel cuore di Vimercate, facilmente raggiungibile.
+            Il nostro bakery si trova nel cuore di Vimercate, facilmente raggiungibile.
           </p>
         </div>
         

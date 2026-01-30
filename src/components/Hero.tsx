@@ -22,7 +22,7 @@ const Hero = () => {
       {/* Content */}
       <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
         <p className="text-accent font-body text-sm md:text-base tracking-[0.3em] uppercase mb-4 animate-fade-in opacity-0" style={{ animationDelay: "0.2s" }}>
-          Pasticceria & Caffetteria
+          Bakery & Caffetteria
         </p>
         
         <h1 className="font-display text-5xl md:text-7xl lg:text-8xl text-primary-foreground font-medium mb-6 animate-fade-in-up opacity-0" style={{ animationDelay: "0.4s" }}>
@@ -30,7 +30,7 @@ const Hero = () => {
         </h1>
         
         <p className="font-body text-primary-foreground/90 text-lg md:text-xl max-w-2xl mx-auto mb-8 leading-relaxed animate-fade-in-up opacity-0" style={{ animationDelay: "0.6s" }}>
-          Dolci artigianali, caffè selezionato e atmosfera accogliente nel cuore di Vimercate
+          Pizzette, focacce, pane fresco e panini artigianali nel cuore di Vimercate
         </p>
         
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 animate-fade-in-up opacity-0" style={{ animationDelay: "0.8s" }}>

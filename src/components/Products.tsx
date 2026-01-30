@@ -1,26 +1,26 @@
 import cappuccinoImg from "@/assets/cappuccino.jpg";
 import pastriesImg from "@/assets/pastries.jpg";
 import breadImg from "@/assets/bread.jpg";
-import { Coffee, Croissant, Cake } from "lucide-react";
+import { Pizza, Wheat, Sandwich } from "lucide-react";
 
 const products = [
   {
-    title: "Colazione",
-    description: "Inizia la giornata con il nostro cappuccino cremoso accompagnato da cornetti freschi appena sfornati.",
-    image: cappuccinoImg,
-    icon: Coffee,
-  },
-  {
-    title: "Pasticceria",
-    description: "Brioche, sfogliatelle, krapfen e dolci artigianali preparati ogni giorno con ingredienti selezionati.",
+    title: "Pizzette & Focacce",
+    description: "Pizzette fragranti appena sfornate e focacce morbide con olio extravergine, preparate ogni giorno con impasto artigianale.",
     image: pastriesImg,
-    icon: Croissant,
+    icon: Pizza,
   },
   {
-    title: "Panetteria",
-    description: "Pane fresco a lievitazione naturale, ciabatte, focacce e specialità da forno tradizionali.",
+    title: "Pane Fresco",
+    description: "Pane a lievitazione naturale, ciabatte croccanti, filoni e specialità da forno cotti nel nostro laboratorio.",
     image: breadImg,
-    icon: Cake,
+    icon: Wheat,
+  },
+  {
+    title: "Panini & Snack",
+    description: "Panini farciti, tramezzini e snack salati perfetti per una pausa pranzo veloce e gustosa.",
+    image: cappuccinoImg,
+    icon: Sandwich,
   },
 ];
 
