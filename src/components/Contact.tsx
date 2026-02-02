@@ -74,8 +74,13 @@ const Contact = () => {
               </div>
             </div>
             
-            {/* Rating */}
-            <div className="bg-gradient-warm rounded-xl p-6">
+            {/* Rating - Clickable */}
+            <a 
+              href="https://www.google.com/maps/place/E.C.Fo.P.+-+Bakery+Cafe/@45.6154,9.3633,17z/data=!4m8!3m7!1s0x4786bc8e0b4c9a1d:0x5c8e0a2e5a6e5a6e!8m2!3d45.6154!4d9.3633!9m1!1b1!16s%2Fg%2F11c1p1p1p1"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block bg-gradient-warm rounded-xl p-6 transition-all duration-300 hover:scale-105 hover:shadow-xl cursor-pointer"
+            >
               <div className="text-center">
                 <div className="flex items-center justify-center gap-1 mb-2">
                   {[1, 2, 3, 4, 5].map((star) => (
@@ -91,8 +96,14 @@ const Contact = () => {
                 </div>
                 <p className="font-display text-2xl text-accent-foreground font-semibold">4.6 / 5</p>
                 <p className="font-body text-sm text-accent-foreground/80">30+ recensioni su Google</p>
+                <p className="font-body text-xs text-accent-foreground/60 mt-2 flex items-center justify-center gap-1">
+                  <span>Clicca per vedere le recensioni</span>
+                  <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                  </svg>
+                </p>
               </div>
-            </div>
+            </a>
           </div>
         </div>
       </div>
